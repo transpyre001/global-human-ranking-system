@@ -1,1 +1,1 @@
-# global-human-lanking-system
+# global-human-ranking-system
